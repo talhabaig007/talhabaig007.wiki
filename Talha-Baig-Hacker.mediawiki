@@ -1,0 +1,63 @@
+{{Short description|Pakistani Ethical Hacker}}
+
+{{Use dmy dates|date=February 2020}}{{Use Pakistani English|date = February 2020}}
+{{Infobox person
+| name          = Talha Baig<!-- use common name/article title -->
+| image         = ![Image](https://commons.wikimedia.org/wiki/File:Talha1.jpg)<!-- filename only, no "File:" or "Image:" prefix, and no enclosing [[brackets]] -->
+| alt           = <!-- descriptive text for use by speech synthesis (text-to-speech) software -->
+| caption       = 
+| birth_name    = Talha Baig Irfan<!-- only use if different from name -->
+| birth_date    = {{birth date and age|df=yes|2002|2|26}}<!-- {{Birth date and age|YYYY|MM|DD}} for living people supply only the year with {{Birth year and age|YYYY}} unless the exact date is already widely published, as per [[WP:DOB]]. For people who have died, use {{Birth date|YYYY|MM|DD}}. -->
+| birth_place   = Lahore, Pujnab, Pakistan
+| death_date    = <!-- {{Death date and age|YYYY|MM|DD|YYYY|MM|DD}} (DEATH date then BIRTH date) -->
+| death_place   = 
+| nationality   = Pakistani
+| other_names   = Baig Sahab
+| occupation    = Ethical Hacker
+| years_active  = 2020, February 
+| website       = [http://www.talhabaig.tech Portfolio]
+| known_for     = 
+| notable_works = 
+}}
+
+== About  ==
+Talha Baig is an Ethical Hacker, Cyber Security Specialist, and Researcher. He has a passion for technology and a comprehensive skill set that spans various domains. As an Ethical Hacker, Cyber Security Specialist, and Researcher, Talha Baig is dedicated to ensuring digital landscapes remain secure and resilient against evolving threats.
+
+He has a background in Web Development, App Development, and Software Development, which gives him a deep understanding of the intricacies of software systems. This unique combination of skills allows him to approach cybersecurity from both offensive and defensive perspectives, making him a valuable asset in the ever-evolving field of information security.
+
+As a Web Developer, Talha Baig has honed the ability to create dynamic and secure websites, ensuring that the digital presence of individuals and organizations is not only visually appealing but also robust against potential cyber threats.
+
+He also has a [https://www.github.com/talhabaig007 GitHub] profile where he shares his projects and contributions. He finds vulnerabilities in websites, computers, and mobile phones. His work in cybersecurity research, ethical hacking, web development, app, and software development is evident in his contributions.
+
+==Education==
+Talha Baig is a distinguished individual known for his contributions in the field of cybersecurity. His educational journey is a testament to his dedication and passion for technology and cybersecurity.
+
+Early Education Talha Baig completed his matriculation with a focus on science from Askari Public School, Lahore, in 2019. His early education laid the foundation for his interest in technology and its various applications.
+
+Intermediate Education Following his matriculation, Talha chose to study commerce and completed his ICOM degree from Govt. Khawaja Rafique Shaheed College in 2021. This phase of his education provided him with a solid understanding of business principles, which would later prove beneficial in his career.
+
+Higher Education In pursuit of his passion for technology, Talha enrolled in the BS Computer Science program at Riphah International University. He successfully completed his degree in 2023. During his time at the university, he honed his skills in various domains, including web development, app development, and software development. His academic projects and contributions reflect his deep understanding of these areas.
+
+Talha Baig’s educational journey has played a significant role in shaping his career. His diverse educational background, combined with his passion for technology, has enabled him to make meaningful contributions to the field of cybersecurity. His work as an Ethical Hacker, Cyber Security Specialist, and Researcher is a testament to his skills and dedication.
+
+==Other work==
+'''Digital Marketing'''
+
+Talha Baig offers comprehensive digital marketing services, specializing in crafting data-driven strategies that elevate brands in the digital realm. From search engine optimization (SEO) to targeted social media campaigns, he harnesses the full spectrum of digital channels to drive visibility, engagement, and conversions. His expert team employs analytics and market insights to optimize every campaign, ensuring a measurable return on investment. Whether the goal is to boost website traffic, increase brand awareness, or drive sales, his digital marketing solutions are tailored to suit specific goals.
+
+'''Graphic Design'''
+
+Talha Baig also offers dynamic graphic design services. His team of creative professionals is dedicated to crafting compelling visual narratives that resonate with audiences. From eye-catching logos and impactful branding materials to engaging social media graphics and stunning marketing collateral, they blend artistic flair with strategic thinking to ensure brands stand out in a crowded digital landscape. Whether establishing a new identity or refreshing an existing one, their designs are meticulously crafted to communicate messages effectively and leave a lasting impression.
+
+Talha Baig’s work in digital marketing and graphic design, as showcased on his website, reflects his multifaceted skill set and commitment to excellence. His contributions in these fields, along with his work in cybersecurity, make him a valuable asset in the digital world.
+
+==External links==
+[https://www.facebook.com/profile.php?id=100063795712836 Facebook ]
+
+[https://www.instagram.com/talhabaig007 Instagram ]
+
+[https://www.twitter.com/talhabaig007 twitter ]
+
+[https://www.tiktok.com/talha_baig007 TikTok ]
+
+[http://www.talhabaig.tech Website]
